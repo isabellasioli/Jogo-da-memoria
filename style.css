@@ -1,0 +1,17 @@
+/* Redefine as propriedades CSS dos elementos.
+Por padrão, cada navegador aplica formatações a certos elementos. */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-color: #5cb959;
+}
+
+img {
+    /* Limita a largura das imagens. */
+    width: 100px;
+}
